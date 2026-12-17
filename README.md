@@ -20,3 +20,46 @@ Cascading Style Sheets
  - Works alongside HTML
  - Used to style web pages to make them look better
  - Change colours, position, effects, font sizes, etc
+
+//==17-12-2026==//
+*<strong></strong> tag*
+this tag is to make something bold (it means its important in the eyes of the browser)
+
+*<em></em> tag*
+this tag is to make something italicize
+
+*<small></small> tag*
+this tag is to make something a little bit smaller
+
+*Heading Tags*
+<h1></h1> (the most important heading in the eyes of the browser) - site title
+<h2></h2> - section on web page
+<h3></h3> - article heading
+<h4></h4> - sub navigation inside the article
+<h5></h5> etc..
+<h6></h6>
+
+*<ul></ul> tag*
+this tag is a unordered list because there's no 1,2,3, they're just a bullet points (ul is a wrapper for li tags)
+
+*<li></li> tag*
+this tag is a single list item (inside the ul tag)
+
+*<ol></ol> tag*
+this tag is ordered list (1,2,3,4,etc)
+
+*<div></div> tag*
+this tag stands for division, and it used to devide content into sections or group together and contain other elements which belong together
+
+*<span></span> tag*
+a way to add a css or javascript hook into a part of text or html
+
+*<br> tag*
+this tag cause a line break, its going to enter on the next line inside the browser
+
+*<hr> tag*
+this tag stands for horizontal rule, it has a gigantic line and its a rule, it seperates content
+
+tips: to easier, type the tag name then "tab" to make the full tag
+quote: a good developer is not made by remembering tags or remembering css styles, its made by "understanding"
+info: one tag doesnt need a closing tag, cause there's no content inside it, all it needs is a single tag

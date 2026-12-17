@@ -60,6 +60,18 @@ this tag cause a line break, its going to enter on the next line inside the brow
 *<hr> tag*
 this tag stands for horizontal rule, it has a gigantic line and its a rule, it seperates content
 
+*<img src="" alt="selijno"> tag*
+this tag is for put an image in a web browser, src attribute is for provide image file path relative to html file, alt attribute is to describe the image using text
+
+*<a href=""></a> tag*
+this tag used to create links to other pages or other websites, href attribute stands for the hyperlink reference (what website you want to go to when user clicks the text inside this tag)
+
+*<blockquote cite=""></blockquote> tag*
+used to quote something from another source or another websites, cite attributes stands for the original source/link of the quote
+
+*style="" attribute*
+inside the tag, used to styling content in a tag using css
+
 tips: to easier, type the tag name then "tab" to make the full tag
 quote: a good developer is not made by remembering tags or remembering css styles, its made by "understanding"
 info: one tag doesnt need a closing tag, cause there's no content inside it, all it needs is a single tag

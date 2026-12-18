@@ -1,7 +1,7 @@
 # html-css-js
 Learn HTML, CSS, &amp; JavaScript crash course from Net Ninja
 
-//==16-12-2026==//
+//==16-12-2026 (Introduction)==//
 *What is HTML?*
 Hypertext Markup Language
  - Used to structure a content on a web page (images, text, forms, etc)
@@ -21,7 +21,7 @@ Cascading Style Sheets
  - Used to style web pages to make them look better
  - Change colours, position, effects, font sizes, etc
 
-//==17-12-2026==//
+//==17-12-2026 (HTML Basics)==//
 *<strong></strong> tag*
 this tag is to make something bold (it means its important in the eyes of the browser)
 

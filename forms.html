@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Forms</title>
+</head>
+<body>
+  <h1>HTML Forms</h1>
+
+  <form>
+    <label for="username">enter username:</label>
+    <input type="text" id="username" name="username" placeholder="username" required>
+    <br><br>
+    <label for="email">enter email:</label>
+    <input type="email" id="email" name="email" placeholder="your mail" required>
+    <br><br>
+    <label for="password">enter password:</label>
+    <input type="password" id="password" name="password" placeholder="1hH*." required>
+
+    <p>select your age:</p>
+    <input type="radio" name="age" value="0-25" id="option1">
+    <label for="option1">0-25</label>
+    <br>
+    <input type="radio" name="age" value="26-50" id="option2">
+    <label for="option2">26-50</label>
+    <br>
+    <input type="radio" name="age" value="other" id="option3">
+    <label for="option3">other</label>
+    <br><br>
+
+    <label for="question">Security question:</label>
+    <select name="question" id="question">
+      <option value="q1">Whats your favorite socks colour?</option>
+      <option value="q2">What month you born?</option>
+      <option value="q3">What is your password?</option>
+    </select>
+
+    <br>
+
+  <label for="answer">Security question answer:</label>
+  <input type="text" name="answer" id="answer">
+
+  <br><br>
+
+  <label for="bio">your bio:</label>
+  <br>
+  <textarea name="bio" id="bio" cols="30" rows="10" placeholder="about you"></textarea>
+
+  <br>
+
+  <input type="submit" value="submit the form">
+  
+  </form>
+
+</body>
+</html>
